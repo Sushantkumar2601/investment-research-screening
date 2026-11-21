@@ -1,0 +1,12 @@
+Issue Type,Summary,Priority,Epic
+Epic,Company data management,High,Company data management
+Story,Upload company universe CSV,High,Company data management
+Story,Validate required input columns,High,Company data management
+Story,Edit company financial metrics,Medium,Company data management
+Epic,Screening configuration,High,Screening configuration
+Story,Configure screening thresholds,High,Screening configuration
+Story,Calculate weighted company scores,High,Screening configuration
+Story,Generate threshold-based risk flags,High,Screening configuration
+Epic,Results and export,Medium,Results and export
+Story,View ranked screening results,Medium,Results and export
+Story,Export screening results to CSV,Low,Results and export
